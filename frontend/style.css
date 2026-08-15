@@ -1,0 +1,15 @@
+body { background-color: #111111; color: #ffffff; font-family: -apple-system, sans-serif; margin: 0; padding: 0; }
+.top-nav { background-color: #ffdc00; color: #000000; padding: 15px; font-weight: bold; font-size: 18px; text-transform: uppercase; letter-spacing: 1px; }
+.main-container { padding: 25px; max-width: 1200px; margin: 0 auto; }
+.card { background-color: #1e1e1e; border-radius: 8px; padding: 20px; margin-bottom: 20px; box-shadow: 0 4px 6px rgba(0,0,0,0.3); border: 1px solid #333; }
+.bg-dark { border: 1px solid #ffdc00; }
+h2 { margin-top: 0; font-size: 20px; border-bottom: 2px solid #333; padding-bottom: 8px; }
+input, select, button { padding: 10px 14px; font-size: 14px; border-radius: 4px; border: 1px solid #444; background: #252525; color: #fff; margin-right: 8px; }
+button { background: #444; border: none; cursor: pointer; font-weight: bold; transition: opacity 0.2s; }
+button:hover { opacity: 0.9; }
+.controls-row { display: flex; align-items: center; margin-bottom: 15px; flex-wrap: wrap; gap: 10px; }
+.data-table { width: 100%; border-collapse: collapse; text-align: left; margin-top: 10px; }
+.data-table th, .data-table td { padding: 12px; border-bottom: 1px solid #333; }
+.data-table th { background-color: #2a2a2a; color: #ffdc00; }
+.status-lbl { margin-top: 10px; font-size: 14px; font-weight: 500; }
+.metrics-output { background: #2b2b2b; color: #ffdc00; padding: 10px; border-radius: 4px; margin-bottom: 10px; font-family: monospace; font-size: 13px; }

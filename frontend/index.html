@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>TaskFlow Engine | Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="top-nav">⚡ Blinkit Engineering Pods Dashboard (TaskFlow)</div>
+    <div class="main-container">
+        <!-- Control Configurations Panel -->
+        <div class="card">
+            <h2>⚙️ System Provisioning</h2>
+            <button onclick="bootstrapInitialSeeds()">Instant Provision Core Data (Seed)</button>
+            <div id="seed_feedback" class="status-lbl"></div>
+        </div>
+
+        <!-- Engine Automated Processing Core -->
+        <div class="card bg-dark">
+            <h2 style="color: #ffdc00;">🤖 AI Quick-Add Processing</h2>
+            <input type="text" id="ai_prompt" placeholder="Type prompt string (e.g. Write integration tests urgent tomorrow)">
+            <button onclick="submitQuickAddTask()" style="background: #ffdc00; color: #000;">Dispatch Pipeline Parser</button>
+            <div id="ai_feedback" class="status-lbl"></div>
+        </div>
+
+        <!-- Main Workspace Tracking -->
+        <div class="card">
+            <h2>📋 Operational Core Work Tasks</h2>
+            <div class="controls-row">
+                <button onclick="loadSystemTasks('priority')">Sort Vector (Insertion Sort)</button>
+                <button onclick="loadSystemTasks()">Reset Sorting Filter</button>
+                <input type="text" id="search_query" placeholder="Query task title context...">
+                <select id="search_algo"><option value="linear">Linear Scan</option><option value="binary">Binary Array Search</option></select>
+                <button onclick="triggerSearchFilter()">Execute Search</button>
+            </div>
+            <div id="metrics_bar" class="metrics-output"></div>
+            <table class="data-table">
+                <thead><tr><th>ID</th><th>Task Title Target</th><th>Priority</th><th>Due Date</th><th>Actions</th></tr></thead>
+                <tbody id="tasks_target_body"></tbody>
+            </table>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
